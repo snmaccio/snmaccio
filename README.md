@@ -46,7 +46,7 @@ Projects involving databases, data processing and backend architecture.
 ### 📫 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO/" target="_blank">
+  <a href="https://www.linkedin.com/in/santino-maccio-48b314254/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/snmaccio">
