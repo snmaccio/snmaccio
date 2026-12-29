@@ -2,13 +2,6 @@
 <h1 align="center">Hi, I'm Santino Maccio 👋</h1>
 
 <h3 align="center">Systems Engineering Student | Software Development | AI & Data</h3>
-
-<p align="center">
-  <a href="https://github.com/snmaccio">
-    <img src="https://komarev.com/ghpvc/?username=snmaccio&style=flat-square&color=blue" alt="Profile views"/>
-  </a>
-</p>
-
 ---
 
 ### 👨‍💻 About Me
