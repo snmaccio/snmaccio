@@ -15,7 +15,6 @@
 
 - 🎓 Systems Engineering student at **UTN FRBA, Argentina**
 - 💻 Interested in Software Engineering, Artificial Intelligence and Data Science
-- 🔐 Exploring Cybersecurity and Cloud Computing
 - 🧠 Passionate about technology, problem-solving and building things
 - 🚀 Always learning and working on new projects
 
