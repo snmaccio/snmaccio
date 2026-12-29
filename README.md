@@ -28,12 +28,24 @@
 
 ---
 
-### 📊 GitHub Stats
+
+## 🚀 Featured Projects
+
+### 🧠 AI & Machine Learning
+Projects focused on artificial intelligence, data analysis and intelligent systems.
+
+### 💻 Software Engineering
+Applications, APIs and software solutions built with modern technologies.
+
+### 🗄️ Data Engineering
+Projects involving databases, data processing and backend architecture.
+
+---
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=snmaccio&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snmaccio&layout=compact&theme=tokyonight&hide_border=true" />
+  <i>More projects coming soon...</i>
 </p>
+
 
 ---
 
