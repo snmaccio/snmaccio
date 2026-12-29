@@ -25,15 +25,6 @@
 
 ## 🚀 Featured Projects
 
-### 🧠 AI & Machine Learning
-Projects focused on artificial intelligence, data analysis and intelligent systems.
-
-### 💻 Software Engineering
-Applications, APIs and software solutions built with modern technologies.
-
-### 🗄️ Data Engineering
-Projects involving databases, data processing and backend architecture.
-
 ---
 
 <p align="center">
